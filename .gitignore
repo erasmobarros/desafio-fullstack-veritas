@@ -1,0 +1,14 @@
+# Backend (Go)
+backend/tasks.json
+
+# Frontend (Node)
+frontend/node_modules/
+frontend/dist/
+
+# Editor
+.vscode/
+.idea/
+
+# SO
+.DS_Store
+Thumbs.db
